@@ -1521,6 +1521,11 @@ void TargetPassConfig::addOptimizedRegAlloc() {
   // PreRA instruction scheduling.
   addPass(&MachineSchedulerID);
 
+  // Hoist COPY instructions from physical register live-ins to before inline
+  // asm instructions with heavy clobber lists, so those physical registers are
+  // free for asm operand allocation.
+  addPass(createPreRAInlineAsmCopyHoistPass());
+
   if (addRegAssignAndRewriteOptimized()) {
     // Perform stack slot coloring and post-ra machine LICM.
     addPass(&StackSlotColoringID);

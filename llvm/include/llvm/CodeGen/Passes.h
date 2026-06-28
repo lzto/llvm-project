@@ -616,6 +616,11 @@ LLVM_ABI extern char &FixupStatepointCallerSavedID;
 /// otherwise this does nothing
 LLVM_ABI FunctionPass *createRegAllocScoringPass();
 
+/// This pass hoists COPY instructions from physical register live-ins to before
+/// inline asm instructions that have heavy clobber lists, allowing the register
+/// allocator to use those physical registers for asm operands.
+LLVM_ABI FunctionPass *createPreRAInlineAsmCopyHoistPass();
+
 /// JMC instrument pass.
 LLVM_ABI ModulePass *createJMCInstrumenterPass();
 

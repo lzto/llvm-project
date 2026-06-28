@@ -258,6 +258,7 @@ LLVM_ABI void initializePostMachineSchedulerLegacyPass(PassRegistry &);
 LLVM_ABI void initializePostRAHazardRecognizerLegacyPass(PassRegistry &);
 LLVM_ABI void initializePostRAMachineSinkingLegacyPass(PassRegistry &);
 LLVM_ABI void initializePostRASchedulerLegacyPass(PassRegistry &);
+LLVM_ABI void initializePreRAInlineAsmCopyHoistPass(PassRegistry &);
 LLVM_ABI void initializePreISelIntrinsicLoweringLegacyPassPass(PassRegistry &);
 LLVM_ABI void initializePrintFunctionPassWrapperPass(PassRegistry &);
 LLVM_ABI void initializePrintModulePassWrapperPass(PassRegistry &);

@@ -176,6 +176,7 @@ add_llvm_component_library(LLVMCodeGen
   PostRAHazardRecognizer.cpp
   PostRASchedulerList.cpp
   PreISelIntrinsicLowering.cpp
+  PreRAInlineAsmCopyHoist.cpp
   ProcessImplicitDefs.cpp
   PrologEpilogInserter.cpp
   PseudoProbeInserter.cpp
